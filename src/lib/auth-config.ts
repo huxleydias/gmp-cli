@@ -7,6 +7,7 @@ export const SCOPES = [
   "https://www.googleapis.com/auth/analytics.readonly",
   "https://www.googleapis.com/auth/webmasters.readonly",
   "https://www.googleapis.com/auth/tagmanager.readonly",
+  "https://www.googleapis.com/auth/tagmanager.edit.containers",
   "https://www.googleapis.com/auth/adwords",
   "https://www.googleapis.com/auth/bigquery.readonly",
   "https://www.googleapis.com/auth/content",
